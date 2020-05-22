@@ -4,7 +4,7 @@ Version 2.10 of this library/module was re-written from scratch to be much easie
 
 It is hoped that this new library can cater for new attributes added to Open Flash Chart without having to make modifications.
 
-This library does take the liberty of assuming the programmer is `*`smart`*`.  The library does not do any lexical or grammar checking.
+This library does take the liberty of assuming the programmer is "smart".  The library does not do any lexical or grammar checking.
 
 # Details #
 The most important file is called **OpenFlashChart.py**
