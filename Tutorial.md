@@ -4,7 +4,7 @@ This tutorial will show you the differences and similarities of creating the req
 
 
 # Version 1.9.7 of Open Flash Chart #
-A very short description of the Python library used is found here: [VersionOne](VersionOne.md)
+A very short description of the Python library used is found here: [VersionOne](./VersionOne)
 
 We will see how you would make a simple chart with three different lines as per example here (without the randomness): http://teethgrinder.co.uk/open-flash-chart/gallery-data.php
 
